@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cloud-security-lab-nhom01-dd3.pages.dev/sitemap.xml
