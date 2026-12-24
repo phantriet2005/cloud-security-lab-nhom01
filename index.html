@@ -1,6 +1,94 @@
-<tr>
-  <td>1</td>
-  <td>Phan Minh Triết</td>
-  <td>23004311</td>
-  <td>Triển khai Cloud & Kiểm thử bảo mật</td>
-</tr>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cloud Security Lab Portfolio - Nhóm 01 - Học phần An toàn Điện toán Đám mây">
+  <title>Cloud Security Lab Portfolio – Nhóm 01</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2e59'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='26' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3ECS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">Học phần: An toàn Điện toán Đám mây</span>
+      <h1>Cloud Security Lab Portfolio – Nhóm 01</h1>
+      <p class="subtitle">Website tĩnh triển khai trên hạ tầng Cloudflare Pages (PaaS + Edge CDN) với CI/CD từ GitHub</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="members-title">
+      <h2 id="members-title">1. Thông tin thành viên nhóm</h2>
+      <p class="section-note">Thông tin thành viên thực hiện Lab 1 – Triển khai Website tĩnh &amp; Đánh giá An toàn cơ bản.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">STT</th>
+              <th scope="col">Họ và tên</th>
+              <th scope="col">MSSV</th>
+              <th scope="col">Vai trò</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Phan Minh Triết</td>
+              <td>23004311</td>
+              <td><span class="role-tag">Nhóm trưởng – Triển khai Cloud</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="summary-title">
+      <h2 id="summary-title">2. Tóm tắt kiến thức Lab Tuần 1</h2>
+      <div class="grid-2">
+        <article class="sub-card">
+          <h3>Mô hình dịch vụ Cloud</h3>
+          <ul>
+            <li><strong>IaaS:</strong> Thuê hạ tầng (máy ảo, mạng, lưu trữ). Ví dụ: AWS EC2, Azure VM.</li>
+            <li><strong>PaaS:</strong> Thuê nền tảng triển khai ứng dụng. Ví dụ: Cloudflare Pages.</li>
+            <li><strong>SaaS:</strong> Sử dụng phần mềm hoàn chỉnh trực tuyến. Ví dụ: GitHub.</li>
+          </ul>
+        </article>
+
+        <article class="sub-card">
+          <h3>Vai trò của CDN &amp; HTTPS</h3>
+          <ul>
+            <li><strong>CDN (Edge Network):</strong> Phân phối nội dung từ máy chủ biên gần người dùng nhất, giúp giảm độ trễ và chống DDoS.</li>
+            <li><strong>HTTPS (TLS):</strong> Mã hóa dữ liệu trên đường truyền và xác thực máy chủ thông qua chứng chỉ số.</li>
+            <li><strong>CI/CD:</strong> Tự động triển khai bản cập nhật mỗi khi có commit mới lên nhánh chính của GitHub.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="security-title">
+      <h2 id="security-title">3. Trọng tâm kiểm tra an toàn website</h2>
+      <div class="grid-3">
+        <article class="mini-card">
+          <h3>Security Headers</h3>
+          <p>Bổ sung file <code>_headers</code> với HSTS, CSP, X-Frame-Options và Permissions-Policy để giảm thiểu XSS, Clickjacking và SSL Stripping.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Hiệu năng &amp; Chuẩn web</h3>
+          <p>Đánh giá bằng Google PageSpeed Insights trên cả Mobile và Desktop theo 4 nhóm: Performance, Accessibility, Best Practices và SEO.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Bảo mật tài khoản</h3>
+          <p>Không đưa mật khẩu hoặc khóa bí mật lên repository Public; khuyến nghị bật xác thực 2 lớp (2FA) trên GitHub và Cloudflare.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Lab 1 – An toàn Điện toán Đám mây · Nhóm 01</p>
+    </div>
+  </footer>
+</body>
+</html>
