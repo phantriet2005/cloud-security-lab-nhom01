@@ -1,4 +1,3 @@
-// functions/api/logout.js
 export const onRequest = {
   async fetch(request, env) {
     const url = new URL(request.url);
